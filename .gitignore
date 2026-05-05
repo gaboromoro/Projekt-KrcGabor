@@ -1,0 +1,10 @@
+bin/
+.metadata/
+.settings/
+*.class
+
+zamestnanci.txt
+zamestnanec_*.txt
+
+prezentacie/
+Agents.md
